@@ -1,5 +1,7 @@
 name: Excavator
 
+# Raises manifests in bucket/ to new GitHub releases (checkver + autoupdate).
+
 on:
   workflow_dispatch:
   schedule:
